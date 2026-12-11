@@ -78,3 +78,7 @@ dist/
 - Resource Packの誤った最低エンジンバージョン `1.26.30` を `1.21.60` に修正しました。
 - `.mcaddon` をBehavior Pack / Resource Packの2つの`.mcpack`を含む正しい構造で再生成しました。
 - レッドストーン信号による起爆処理を追加しました。
+
+## ライセンス
+
+`dist/big_boom_tnt_bp/` にある本プロジェクト独自のスクリプトと動作定義は [MIT License](LICENSE) です。アイコン、テクスチャ、リソースパック素材、Minecraftの素材、配布済み `.mcaddon` 全体は、このライセンスの対象外です。
